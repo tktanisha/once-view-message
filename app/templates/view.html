@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secret Message</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Secret Message</h2>
+
+        <p class="secret">{{ message }}</p>
+
+        <p class="note">
+            This message will self-destruct after expiry.
+        </p>
+    </div>
+</body>
+</html>

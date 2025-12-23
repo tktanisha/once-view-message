@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secret Created</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Secret Link Created</h2>
+
+        <p>
+            <strong>Link:</strong><br>
+            <a href="{{ secret_url }}">{{ secret_url }}</a>
+        </p>
+
+        <p class="note">Expires in {{ expiry }} minutes</p>
+
+        <p class="note">
+            Share this link. It can be opened only once.
+        </p>
+    </div>
+</body>
+</html>
